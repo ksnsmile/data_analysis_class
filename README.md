@@ -59,3 +59,13 @@ A deployment should start from a tagged and tested revision.
 - Verify the service after restart.
 - Confirm the expected revision is running.
 <!-- /docs:deployment:2c8eb45e -->
+
+<!-- docs:development:3b0a5485 -->
+## Development
+
+Local development for data_analysis_class should stay reproducible; pin tool versions where possible.
+
+- Reproduce the problem before changing code.
+- Keep the diff focused on the reported issue.
+- Mention any manual verification in the pull request.
+<!-- /docs:development:3b0a5485 -->
